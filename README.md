@@ -13,8 +13,8 @@ Analizar y procesar información ambiental mediante la biblioteca `pandas`, apli
 | `0_ejemplo_clase_pandas.ipynb` | Ejemplo general de lectura y manipulación de datos. | Todos |
 | `reto1_lectura_datos.ipynb` | Cargar, explorar y describir los datos. | dennis reyes |
 | `reto2_filtros_pandas.ipynb` | Aplicar filtros y condiciones lógicas (pH, temperatura, oxígeno). | dennis reyes |
-| `reto3_funciones_estadisticas.ipynb` | Calcular estadísticas y generar nuevas columnas con operaciones. | Estudiante 3 |
-| `reto4_integracion_final.ipynb` | Unir los resultados previos y realizar un diagnóstico integral. | Estudiante 4 |
+| `reto3_funciones_estadisticas.ipynb` | Calcular estadísticas y generar nuevas columnas con operaciones. | lizeth leon |
+| `reto4_integracion_final.ipynb` | Unir los resultados previos y realizar un diagnóstico integral. | lizeth leon|
 
 ### ⚙️ Pasos para completar la tarea
 1️⃣ Cada integrante debe desarrollar el notebook que le corresponde.  
